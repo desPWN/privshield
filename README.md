@@ -39,8 +39,10 @@ If you are on Windows, you can get everything running in two clicks without typi
 
 1. **Initial Setup:** Double-click **`setup.bat`**  
    *(Installs all Python dependencies and npm packages automatically).*
-2. **Launch Application:** Double-click **`start.bat`**  
+2. **Launch Locally:** Double-click **`start.bat`**  
    *(Starts both the FastAPI backend and Vite frontend, then opens your browser automatically).*
+3. **Presentation Mode (Temporary Public Link via Cloudflare Tunnel):** Double-click **`start_tunnel.bat`**  
+   *(Builds the frontend if needed, serves both UI and API on port 8000, opens a temporary `https://*.trycloudflare.com` link, and copies it to your clipboard. Double-click `start_tunnel.bat` again when your presentation ends to take it offline. Requires `cloudflared`: `winget install Cloudflare.cloudflared`.)*
 
 ---
 
@@ -50,7 +52,7 @@ If you prefer using the terminal (macOS, Linux, or Windows PowerShell):
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/privshield.git
+git clone https://github.com/desPWN/privshield.git
 cd privshield
 ```
 

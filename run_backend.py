@@ -9,5 +9,6 @@ if str(project_root) not in sys.path:
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("backend.app.main:app", host="127.0.0.1", port=8000, reload=True)
+    reload_enabled = os.environ.get("PRIVSHIELD_NO_RELOAD", "").lower() not in ("1", "true", "yes")
+    uvicorn.run("backend.app.main:app", host="127.0.0.1", port=8000, reload=reload_enabled)
 
